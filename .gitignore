@@ -1,0 +1,11 @@
+__pycache__
+.env
+.history
+.hypothesis/
+build/
+reports/
+/node_modules
+backend/node_modules
+frontend/node_modules
+/venv
+backend/.venvBackend
